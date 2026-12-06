@@ -120,7 +120,7 @@ line 119: changed
 line 120: changed
 line 121: changed
 line 122: changed
-line 123: base
+line 123: changed
 line 124: base
 line 125: base
 line 126: base
