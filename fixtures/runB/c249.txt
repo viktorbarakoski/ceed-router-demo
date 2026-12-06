@@ -242,7 +242,7 @@ line 241: changed
 line 242: changed
 line 243: changed
 line 244: changed
-line 245: base
+line 245: changed
 line 246: base
 line 247: base
 line 248: base
