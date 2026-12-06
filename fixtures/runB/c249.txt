@@ -1,6 +1,6 @@
 line 001: changed
 line 002: changed
-line 003: base
+line 003: changed
 line 004: base
 line 005: base
 line 006: base
