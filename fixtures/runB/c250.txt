@@ -100,7 +100,7 @@ line 099: changed
 line 100: changed
 line 101: changed
 line 102: changed
-line 103: base
+line 103: changed
 line 104: base
 line 105: base
 line 106: base
