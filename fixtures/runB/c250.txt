@@ -24,7 +24,7 @@ line 023: changed
 line 024: changed
 line 025: changed
 line 026: changed
-line 027: base
+line 027: changed
 line 028: base
 line 029: base
 line 030: base
