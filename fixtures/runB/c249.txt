@@ -3,7 +3,7 @@ line 002: changed
 line 003: changed
 line 004: changed
 line 005: changed
-line 006: base
+line 006: changed
 line 007: base
 line 008: base
 line 009: base
