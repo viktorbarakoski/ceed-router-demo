@@ -44,7 +44,7 @@ line 043: changed
 line 044: changed
 line 045: changed
 line 046: changed
-line 047: base
+line 047: changed
 line 048: base
 line 049: base
 line 050: base
