@@ -40,7 +40,7 @@ line 039: changed
 line 040: changed
 line 041: changed
 line 042: changed
-line 043: base
+line 043: changed
 line 044: base
 line 045: base
 line 046: base
