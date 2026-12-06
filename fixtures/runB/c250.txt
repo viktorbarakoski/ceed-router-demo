@@ -1,5 +1,5 @@
 line 001: changed
-line 002: base
+line 002: changed
 line 003: base
 line 004: base
 line 005: base
