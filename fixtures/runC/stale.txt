@@ -1,0 +1,1 @@
+C0 fixture: stale 1
