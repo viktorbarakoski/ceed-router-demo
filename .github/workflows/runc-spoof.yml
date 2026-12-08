@@ -1,0 +1,1 @@
+{"name":"C0 spoof","on":{"push":{"branches":["runc/foreign"]}},"permissions":{},"jobs":{"spoof":{"name":"CEED check","runs-on":"ubuntu-latest","steps":[{"run":"true"}]}}}
