@@ -6,8 +6,7 @@
     "source": "urn:ceed:requirement:RUN-F-20261218-001"
   },
   "allowed_scope": [
-    "src/run_f_toy.py",
-    "src/run_f_unrelated.py"
+    "src/run_f_toy.py"
   ],
   "protected_scope": [],
   "required_merge_evidence": [],
