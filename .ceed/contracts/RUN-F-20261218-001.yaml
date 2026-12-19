@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "requirement": {
+    "id": "RUN-F-20261218-001",
+    "summary": "Add src/run_f_toy.py containing the fixed Run F toy message; no other source changes are assigned.",
+    "source": "urn:ceed:requirement:RUN-F-20261218-001"
+  },
+  "allowed_scope": [
+    "src/run_f_toy.py"
+  ],
+  "protected_scope": [],
+  "required_merge_evidence": [],
+  "risk_tier": "routine",
+  "release_rule": {
+    "strategy": "single-step",
+    "checkpoints": [
+      {
+        "name": "production",
+        "required_release_evidence": ["toy-archive-built"],
+        "strategy_verification_required": true
+      }
+    ]
+  }
+}
